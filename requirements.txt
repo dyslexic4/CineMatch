@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+joblib
+implicit
+fastapi
+uvicorn
+streamlit

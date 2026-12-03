@@ -1,0 +1,7 @@
+archive/
+model.joblib
+results.csv
+poster_cache.json
+__pycache__/
+*.pyc
+.DS_Store
